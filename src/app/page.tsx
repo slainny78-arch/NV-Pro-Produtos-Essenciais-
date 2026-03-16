@@ -1,36 +1,34 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Categories from "@/components/Categories";
-import TrustSection from "@/components/TrustSection";
-import InstitutionalBanner from "@/components/InstitutionalBanner";
-import FinalBlock from "@/components/FinalBlock";
+import QuickReorder from "@/components/QuickReorder";
 import ProductsHighlight from "@/components/ProductsHighlight";
-import Footer from "@/components/Footer";
+import Features from "@/components/Features";
+import TrustSection from "@/components/TrustSection";
 
 export default function Home() {
   return (
     <>
       <Header />
       <main className="min-h-screen">
-        {/* 1. HERO PRINCIPAL */}
+        {/* 1) HERO PRINCIPAL (Benefits Bar will be inside Header) */}
         <Hero />
 
-        {/* 2. CATEGORIAS PRINCIPAIS */}
+        {/* 2) BLOCO DE CATEGORIAS PRINCIPAIS */}
         <Categories />
 
-        {/* 3. SEÇÃO DE CONFIANÇA / PROFISSIONAIS */}
-        <TrustSection />
+        {/* 3) BLOCO DE REPOSIÇÃO RÁPIDA (Strategic) */}
+        <QuickReorder />
 
-        {/* 4. BANNER INSTITUCIONAL */}
-        <InstitutionalBanner />
-
-        {/* 5. BLOCO FINAL */}
-        <FinalBlock />
-
-        {/* Keeping highlight for functionality (optional based on "mantter local") */}
+        {/* 4) BLOCO DE PRODUTOS EM DESTAQUE */}
         <ProductsHighlight />
+
+        {/* 5) BLOCO DE DIFERENCIAIS DA NV PRO */}
+        <Features />
+
+        {/* 6) BLOCO DE CONFIANÇA / APOIO */}
+        <TrustSection />
       </main>
-      <Footer />
     </>
   );
 }

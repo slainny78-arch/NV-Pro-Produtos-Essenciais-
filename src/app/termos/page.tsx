@@ -13,7 +13,7 @@ export default function TermosPage() {
                     <div className="bg-white p-8 md:p-12 rounded-sm shadow-sm border border-[#333333]/10 text-[#333333] leading-relaxed space-y-8">
                         <section>
                             <h2 className="text-xl font-bold font-heading text-[#111111] mb-4">Aceitação dos Termos</h2>
-                            <p>Ao acessar e utilizar o site da NV PRO, você concorda com nossos Termos de Uso. Este site destina-se ao suporte de suprimentos para profissionais do setor da beleza (B2B).</p>
+                            <p>Ao acessar e utilizar o site da NV PRO, você concorda com nossos Termos de Uso. Este site destina-se ao suporte de suprimentos com venda exclusiva para profissionais do setor da beleza.</p>
                         </section>
 
                         <section>
@@ -22,8 +22,8 @@ export default function TermosPage() {
                         </section>
 
                         <section>
-                            <h2 className="text-xl font-bold font-heading text-[#111111] mb-4">Políticas Comerciais B2B</h2>
-                            <p>Por tratar-se de uma plataforma fundamentalmente B2B, reservamo-nos o direito de limitar as quantidades disponíveis ou alterar valores em função de políticas do distribuidor ou disponibilidade de estoque, mediante aviso no momento da validação do checkout.</p>
+                            <h2 className="text-xl font-bold font-heading text-[#111111] mb-4">Políticas de Venda para Profissionais</h2>
+                            <p>Por tratar-se de uma plataforma voltada ao abastecimento profissional, reservamo-nos o direito de limitar as quantidades disponíveis ou alterar valores em função de políticas do distribuidor ou disponibilidade de estoque, mediante aviso no momento da validação do checkout.</p>
                         </section>
                     </div>
                 </div>

@@ -1,60 +1,42 @@
-import Image from 'next/image';
-import Link from 'next/link';
-
-const trustCards = [
-    {
-        id: 1,
-        title: 'Juliana - Nail Designer',
-        text: '"Quando preciso repor materiais rápido, o NV PRO sempre resolve."',
-        image: '/trust-juliana.png',
-    },
-    {
-        id: 2,
-        title: 'Biossegurança',
-        text: '"Produtos essenciais que não podem faltar no atendimento."',
-        image: '/cat-biosseguranca.png', // Reuse high-quality sterile image
-    },
-    {
-        id: 3,
-        title: 'Carla - Esteticista',
-        text: '"Atendimento ótimo e compra garantida no esteticista."',
-        image: '/trust-carla.png',
-    }
-];
+import { ShieldCheck, CreditCard, MessageCircle, HelpCircle } from 'lucide-react';
 
 export default function TrustSection() {
-    return (
-        <section className="py-24 bg-white">
-            <div className="container mx-auto px-6">
-                <div className="text-center mb-16">
-                    <h2 className="text-3xl md:text-4xl font-bold font-heading text-[#111111] mb-2 tracking-tight">
-                        <span className="italic font-light">As virelus</span> essenciais em experto
-                    </h2>
-                </div>
+    const trustPoints = [
+        {
+            icon: <ShieldCheck className="w-8 h-8 text-primary" />,
+            title: "Compra segura",
+            description: "Plataforma protegida e ambiente seguro para suas transações."
+        },
+        {
+            icon: <CreditCard className="w-8 h-8 text-primary" />,
+            title: "Pagamento flexível",
+            description: "Aceitamos Pix e cartões com parcelamento facilitado."
+        },
+        {
+            icon: <MessageCircle className="w-8 h-8 text-primary" />,
+            title: "Suporte Profissional",
+            description: "Atendimento técnico humanizado via WhatsApp."
+        },
+        {
+            icon: <HelpCircle className="w-8 h-8 text-primary" />,
+            title: "Dúvidas técnicas?",
+            description: "Estamos prontos para orientar sobre o uso de cada item."
+        }
+    ];
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {trustCards.map((card) => (
-                        <div key={card.id} className="group bg-[#F9F7F5] rounded-md overflow-hidden flex flex-col shadow-sm border border-[#333333]/5">
-                            <div className="aspect-[3/2] relative overflow-hidden">
-                                <Image
-                                    src={card.image}
-                                    alt={card.title}
-                                    fill
-                                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                                />
+    return (
+        <section className="py-24 bg-white border-t border-[#EEEEEE]">
+            <div className="container mx-auto px-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+                    {trustPoints.map((point, index) => (
+                        <div key={index} className="flex flex-col items-center text-center group">
+                            <div className="mb-6 p-4 bg-[#F9F7F5] rounded-full group-hover:bg-primary/10 transition-colors duration-300">
+                                {point.icon}
                             </div>
-                            <div className="p-8 flex flex-col items-center text-center">
-                                <h3 className="text-xl font-bold font-heading text-[#111111] mb-4">{card.title}</h3>
-                                <p className="text-[#444444] text-sm leading-relaxed mb-8 font-light italic">
-                                    {card.text}
-                                </p>
-                                <Link
-                                    href="/produtos"
-                                    className="px-8 py-2.5 bg-[#C60B12] text-white text-xs font-bold uppercase tracking-widest rounded-sm hover:bg-[#111111] transition-colors"
-                                >
-                                    Comprar
-                                </Link>
-                            </div>
+                            <h3 className="text-sm font-black font-heading text-[#111111] mb-2 uppercase tracking-widest">{point.title}</h3>
+                            <p className="text-[#111111]/60 text-xs font-medium leading-relaxed max-w-[200px]">
+                                {point.description}
+                            </p>
                         </div>
                     ))}
                 </div>

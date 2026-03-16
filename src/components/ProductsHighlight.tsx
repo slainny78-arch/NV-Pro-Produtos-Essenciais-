@@ -55,42 +55,51 @@ export default function ProductsHighlight() {
     };
 
     return (
-        <section className="py-20 bg-white">
+        <section className="py-24 bg-white border-t border-[#EEEEEE]">
             <div className="container mx-auto px-6">
-                <div className="text-center mb-12">
-                    <h2 className="text-3xl font-bold font-heading text-[#111111] mb-4">Produtos em destaque</h2>
-                    <p className="text-[#333333] max-w-2xl mx-auto">Itens essenciais para o dia a dia do profissional.</p>
+                <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div>
+                        <h2 className="text-4xl md:text-5xl font-black font-heading text-[#111111] mb-4 tracking-tighter uppercase">
+                            Destaques <span className="text-primary italic">da semana</span>
+                        </h2>
+                        <p className="text-[#111111]/60 font-medium max-w-xl">
+                            Os itens mais procurados pelas profissionais para manter o estoque em dia.
+                        </p>
+                    </div>
+                    <Link href="/produtos" className="text-sm font-bold uppercase tracking-widest text-[#111111] border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                        Ver catálogo completo
+                    </Link>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {products.map((product) => (
-                        <div key={product.id} className="bg-white border border-[#333333]/10 rounded-sm shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col overflow-hidden relative">
+                        <div key={product.id} className="group bg-white border border-[#EEEEEE] rounded-sm hover:border-primary transition-all duration-300 flex flex-col overflow-hidden relative">
                             {/* Product Image */}
-                            <div className="h-64 border-b border-[#333333]/5 overflow-hidden">
+                            <div className="aspect-square relative overflow-hidden bg-[#F9F7F5]">
                                 <ProductImage
                                     src={product.image}
                                     placeholder={product.imagePlaceholder}
                                     alt={product.name}
                                 />
+                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors" />
                             </div>
 
-                            <div className="p-6 flex flex-col flex-grow">
-                                <h3 className="text-lg font-bold font-heading text-[#111111] mb-2">{product.name}</h3>
-                                <p className="text-xl font-medium text-[#333333] mb-6">{product.priceStr}</p>
+                            <div className="p-8 flex flex-col flex-grow text-center">
+                                <h3 className="text-lg font-bold font-heading text-[#111111] mb-2 uppercase tracking-tight">{product.name}</h3>
+                                <p className="text-2xl font-black text-primary mb-8">{product.priceStr}</p>
 
                                 <div className="mt-auto flex flex-col gap-3">
                                     <button
                                         onClick={() => handleAdd(product)}
-                                        className="w-full inline-block text-center bg-[#C60B12] hover:bg-[#C60B12]/90 text-white py-3 rounded-sm font-medium transition-colors duration-300 relative overflow-hidden"
+                                        className={`w-full py-4 rounded-sm font-black uppercase text-xs tracking-widest transition-all duration-300 relative overflow-hidden
+                                            ${addedItems[product.id] 
+                                                ? 'bg-green-600 text-white' 
+                                                : 'bg-[#111111] text-white hover:bg-primary hover:text-[#111111]'
+                                            }
+                                        `}
                                     >
-                                        {addedItems[product.id] ? 'Adicionado!' : 'Adicionar ao carrinho'}
+                                        {addedItems[product.id] ? '✔ Adicionado' : 'Adicionar ao carrinho'}
                                     </button>
-                                    <Link
-                                        href={product.href}
-                                        className="w-full inline-block text-center border border-[#333333]/20 hover:border-[#111111] text-[#111111] py-3 rounded-sm font-medium transition-colors duration-300"
-                                    >
-                                        Ver produto
-                                    </Link>
                                 </div>
                             </div>
                         </div>

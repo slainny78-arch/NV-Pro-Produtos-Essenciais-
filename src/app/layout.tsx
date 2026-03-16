@@ -19,10 +19,10 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "NV PRO — Produtos Essenciais",
-  description: "E-commerce B2B para profissionais da beleza. Reposição rápida e entrega expressa em Joinville.",
+  description: "Venda exclusiva para profissionais da beleza. Reposição rápida e entrega expressa em Joinville.",
   openGraph: {
     title: "NV PRO — Produtos Essenciais",
-    description: "E-commerce B2B para profissionais da beleza. Reposição rápida.",
+    description: "Distribuição especializada para profissionais da beleza. Reposição rápida.",
     locale: "pt_BR",
     type: "website",
   }

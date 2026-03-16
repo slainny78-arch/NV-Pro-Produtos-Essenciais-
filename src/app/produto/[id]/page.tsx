@@ -256,7 +256,7 @@ export default function ProductPage() {
                             </div>
                             <div className="p-6 md:p-12 text-[#333333] max-w-4xl text-sm md:text-base leading-relaxed">
                                 <p className="mb-4">O {product.name} é um item indispensável para o fluxo de trabalho seguro e eficiente em seu estabelecimento de beleza ou clínica de estética. Desenvolvido com materiais de alto padrão, garante confiabilidade no uso diário.</p>
-                                <p>Nossos produtos de padrão B2B são escolhidos a dedo para atender as exigências reais do profissional moderno, focando em durabilidade, biossegurança rigorosa e excelente custo-benefício.</p>
+                                <p>Nossos produtos de padrão profissional são escolhidos a dedo para atender as exigências reais do profissional moderno, focando em durabilidade, biossegurança rigorosa e excelente custo-benefício.</p>
                             </div>
                         </div>
                     </div>

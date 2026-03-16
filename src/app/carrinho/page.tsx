@@ -58,7 +58,7 @@ export default function CartPage() {
                                         <div className="w-24 h-24 shrink-0 overflow-hidden rounded-sm border border-[#333333]/5">
                                             <ProductImage
                                                 src={item.image}
-                                                placeholder={item.imagePlaceholder || 'IMG'}
+                                                placeholder={item.imagePlaceholder || 'IMAGEM'}
                                                 alt={item.name}
                                             />
                                         </div>

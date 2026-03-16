@@ -5,7 +5,7 @@ import { ChevronRight } from 'lucide-react';
 const homeCategories = [
     {
         id: 'manicure',
-        name: 'Manicure & Pedicure',
+        name: 'Manicure',
         image: '/cat-manicure.png',
         href: '/produtos?categoria=Manicure'
     },
@@ -22,41 +22,56 @@ const homeCategories = [
         href: '/produtos?categoria=Descart%C3%A1veis'
     },
     {
-        id: 'acessorios',
-        name: 'Acessórios Profissionais',
+        id: 'estetica',
+        name: 'Estética',
+        image: '/cat-estetica.png',
+        href: '/produtos?categoria=Estética'
+    },
+    {
+        id: 'cabeleireiro',
+        name: 'Cabeleireiro',
+        image: '/cat-cabeleireiro.png',
+        href: '/produtos?categoria=Cabeleireiro'
+    },
+    {
+        id: 'reposicao-rapida',
+        name: 'Reposição rápida',
         image: '/cat-acessorios.png',
-        href: '/produtos'
+        href: '/reposicao-rapida'
     }
 ];
 
 export default function Categories() {
     return (
-        <section id="categorias" className="py-24 bg-[#F9F7F5]">
+        <section id="categorias" className="py-24 bg-white">
             <div className="container mx-auto px-6">
                 <div className="text-center mb-16">
-                    <h2 className="text-3xl md:text-4xl font-bold font-heading text-[#111111] mb-2 tracking-tight">
-                        <span className="italic font-light">Rotorates siniles</span> em estadio e reydo
+                    <h2 className="text-4xl md:text-5xl font-black font-heading text-[#111111] mb-4 tracking-tighter uppercase">
+                        Abastecimento <span className="text-primary italic">por categoria</span>
                     </h2>
+                    <p className="text-[#111111]/60 font-medium max-w-2xl mx-auto">
+                        Tudo o que sua operação precisa organizado para facilitar seu pedido de reposição.
+                    </p>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 md:gap-6">
                     {homeCategories.map((cat) => (
                         <Link
                             key={cat.id}
                             href={cat.href}
-                            className="group relative flex flex-col bg-white rounded-md overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+                            className="group relative flex flex-col bg-white rounded-sm overflow-hidden border border-[#EEEEEE] hover:border-primary transition-all duration-300"
                         >
-                            <div className="aspect-[4/3] relative overflow-hidden">
+                            <div className="aspect-square relative overflow-hidden">
                                 <Image
                                     src={cat.image}
                                     alt={cat.name}
                                     fill
-                                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                                 />
+                                <div className="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors" />
                             </div>
-                            <div className="p-6 flex items-center justify-between border-t border-[#F5F1ED]">
-                                <h3 className="text-lg font-bold font-heading text-[#111111]">{cat.name}</h3>
-                                <ChevronRight className="w-5 h-5 text-[#C60B12] opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all duration-300" />
+                            <div className="p-4 bg-white text-center">
+                                <h3 className="text-sm font-bold font-heading text-[#111111] uppercase tracking-tight group-hover:text-primary transition-colors">{cat.name}</h3>
                             </div>
                         </Link>
                     ))}

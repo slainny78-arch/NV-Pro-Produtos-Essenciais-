@@ -13,7 +13,7 @@ export default function PoliticaTrocaPage() {
                     <div className="bg-white p-8 md:p-12 rounded-sm shadow-sm border border-[#333333]/10 text-[#333333] leading-relaxed space-y-8">
                         <section>
                             <h2 className="text-xl font-bold font-heading text-[#111111] mb-4">Condições Gerais</h2>
-                            <p>Nossa política visa manter a relação de confiança com o cliente corporativo (B2B). As garantias são regidas pelo Código de Defesa do Consumidor, com adaptações para o modelo de fornecimento profissional.</p>
+                            <p>Nossa política visa manter a relação de confiança com nossos parceiros profissionais. As garantias são regidas pelo Código de Defesa do Consumidor, com adaptações para o modelo de fornecimento especializado.</p>
                         </section>
 
                         <section>

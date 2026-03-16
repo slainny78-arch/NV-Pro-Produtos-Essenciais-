@@ -3,42 +3,45 @@ import Link from 'next/link';
 
 export default function Hero() {
     return (
-        <section className="relative min-h-[90vh] flex items-center pt-24 bg-[#111111] overflow-hidden">
+        <section className="relative min-h-[90vh] flex items-center pt-32 bg-[#111111] overflow-hidden">
             {/* Background Image with Overlay */}
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/hero-premium.png"
-                    alt="Essenciais profissionais"
+                    alt="NV PRO — Essenciais para Profissionais"
                     fill
-                    className="object-cover object-center opacity-70"
+                    className="object-cover object-center opacity-40"
                     priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent" />
             </div>
 
             <div className="container mx-auto px-6 relative z-10 py-16">
-                <div className="max-w-3xl">
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold font-heading leading-[1.1] text-white mb-8 tracking-tight">
-                        Essenciais profissionais para <br />
-                        <span className="italic font-light opacity-90">quem vive da beleza</span>
+                <div className="max-w-4xl">
+                    <span className="inline-block bg-primary text-[#F5F1ED] px-4 py-1.5 mb-6 text-[10px] md:text-xs font-bold uppercase tracking-widest rounded-sm">
+                        Exclusivo para profissionais da beleza
+                    </span>
+                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-black font-heading leading-[1] text-white mb-8 tracking-tighter uppercase">
+                        Essenciais profissionais <br />
+                        <span className="text-primary opacity-90 italic">para quem vive da beleza</span>
                     </h1>
 
-                    <p className="text-lg md:text-xl text-white/80 leading-relaxed max-w-xl mb-12 font-light">
-                        Descartáveis, biossegurança e acessórios que fazem parte da rotina de quem trabalha com cuidado, técnica e presença.
+                    <p className="text-xl md:text-2xl text-[#F5F1ED]/80 leading-relaxed max-w-2xl mb-12 font-medium">
+                        Venda exclusiva para profissionais da área, com foco em reposição rápida, biossegurança e acessórios essenciais.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-5">
                         <Link
                             href="/produtos"
-                            className="px-10 py-4 bg-transparent border border-white text-white font-bold text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 text-center"
+                            className="px-12 py-5 bg-primary text-[#111111] font-black text-sm uppercase tracking-widest hover:bg-primary/90 transition-all duration-300 text-center rounded-sm"
                         >
-                            Ver produtos essenciais
+                            Ver produtos
                         </Link>
                         <Link
-                            href="/produtos"
-                            className="px-10 py-4 bg-[#C60B12] text-white font-bold text-sm uppercase tracking-widest hover:bg-[#C60B12]/90 transition-all duration-300 text-center"
+                            href="/reposicao-rapida"
+                            className="px-12 py-5 bg-transparent border-2 border-white text-white font-black text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 text-center rounded-sm"
                         >
-                            Comprar agora
+                            Reposição rápida
                         </Link>
                     </div>
                 </div>

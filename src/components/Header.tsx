@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useCart } from "@/context/CartContext";
 import { ShoppingCart } from 'lucide-react';
+import BenefitsBar from './BenefitsBar';
 
 export default function Header() {
     const { totalItems } = useCart();
@@ -10,15 +11,16 @@ export default function Header() {
 
     return (
         <header className="fixed w-full top-0 z-50 bg-[#111111]/90 backdrop-blur-md border-b border-[#333333]">
+            <BenefitsBar />
             <div className="container mx-auto px-6 py-4 flex items-center justify-between">
                 {/* Logo */}
                 <div className="flex items-center">
                     <Link href="/" className="text-2xl font-bold font-heading">
-                        <span className="text-primary">NV</span> <span className="text-foreground">PRO</span>
+                        <span className="text-primary">NV</span> <span className="text-[#F5F1ED]">PRO</span>
                     </Link>
                 </div>
 
-                <nav className="hidden md:flex items-center gap-8">
+                <nav className="hidden lg:flex items-center gap-8">
                     <Link href="/" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Início</Link>
                     <Link href="/reposicao-rapida" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Reposição rápida</Link>
                     <Link href="/#categorias" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Categorias</Link>
@@ -43,9 +45,9 @@ export default function Header() {
                     </Link>
 
                     {/* Call to Action */}
-                    <button className="hidden sm:block bg-primary hover:bg-primary/90 text-foreground px-6 py-2.5 rounded-sm font-medium transition-all duration-300">
+                    <Link href="/contato" className="hidden sm:block bg-primary hover:bg-primary/90 text-[#111111] px-6 py-2.5 rounded-sm font-bold transition-all duration-300">
                         Fale conosco
-                    </button>
+                    </Link>
                 </div>
             </div>
         </header>
