@@ -5,6 +5,7 @@ import QuickReorder from "@/components/QuickReorder";
 import ProductsHighlight from "@/components/ProductsHighlight";
 import Features from "@/components/Features";
 import TrustSection from "@/components/TrustSection";
+import InstitutionalBanner from "@/components/InstitutionalBanner";
 
 export default function Home() {
   return (
@@ -23,7 +24,10 @@ export default function Home() {
         {/* 4) BLOCO DE PRODUTOS EM DESTAQUE */}
         <ProductsHighlight />
 
-        {/* 5) BLOCO DE DIFERENCIAIS DA NV PRO */}
+        {/* 5) APOIO À ROTINA PROFISSIONAL (Social Proof) */}
+        <InstitutionalBanner />
+
+        {/* 6) BLOCO DE DIFERENCIAIS DA NV PRO */}
         <Features />
 
         {/* 6) BLOCO DE CONFIANÇA / APOIO */}

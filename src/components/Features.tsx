@@ -3,29 +3,29 @@ import { ShieldCheck, Zap, Headphones, Truck } from 'lucide-react';
 export default function Features() {
     const cards = [
         {
-            title: "Venda exclusiva",
-            description: "Venda exclusiva para profissionais da beleza devidamente identificados.",
+            title: "EXCLUSIVO PARA PROFISSIONAIS",
+            description: "Produtos selecionados para atender a rotina de quem trabalha com beleza e precisa de reposição confiável.",
             icon: <ShieldCheck className="w-12 h-12 text-primary mb-6" />,
             bg: "bg-white",
             text: "text-[#111111]"
         },
         {
-            title: "Reposição ágil",
-            description: "Foco em itens essenciais para que seu atendimento nunca pare por falta de estoque.",
+            title: "REPOSIÇÃO SEM PERDER TEMPO",
+            description: "Foco nos itens essenciais para você comprar rápido e evitar falta de produto no atendimento.",
             icon: <Zap className="w-12 h-12 text-primary mb-6" />,
             bg: "bg-[#F9F7F5]",
             text: "text-[#111111]"
         },
         {
-            title: "Atendimento PRO",
-            description: "Suporte especializado via WhatsApp para Sanar dúvidas e agilizar pedidos.",
+            title: "ATENDIMENTO QUE AGILIZA",
+            description: "Suporte via WhatsApp para tirar dúvidas, orientar pedidos e facilitar sua compra.",
             icon: <Headphones className="w-12 h-12 text-primary mb-6" />,
             bg: "bg-white",
             text: "text-[#111111]"
         },
         {
-            title: "Logística local",
-            description: "Entrega expressa em Joinville e envios rápidos para outras regiões.",
+            title: "LOGÍSTICA RÁPIDA E EFICIENTE",
+            description: "Entrega expressa em Joinville e envios para outras regiões com praticidade e segurança.",
             icon: <Truck className="w-12 h-12 text-primary mb-6" />,
             bg: "bg-[#F9F7F5]",
             text: "text-[#111111]"

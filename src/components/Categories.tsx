@@ -4,10 +4,10 @@ import { ChevronRight } from 'lucide-react';
 
 const homeCategories = [
     {
-        id: 'manicure',
-        name: 'Manicure',
-        image: '/cat-manicure.png',
-        href: '/produtos?categoria=Manicure'
+        id: 'descartaveis',
+        name: 'Descartáveis',
+        image: '/cat-descartaveis.png',
+        href: '/produtos?categoria=Descart%C3%A1veis'
     },
     {
         id: 'biosseguranca',
@@ -16,16 +16,10 @@ const homeCategories = [
         href: '/produtos?categoria=Biosseguran%C3%A7a'
     },
     {
-        id: 'descartaveis',
-        name: 'Descartáveis',
-        image: '/cat-descartaveis.png',
-        href: '/produtos?categoria=Descart%C3%A1veis'
-    },
-    {
-        id: 'estetica',
-        name: 'Estética',
-        image: '/cat-estetica.png',
-        href: '/produtos?categoria=Estética'
+        id: 'unhas-podologia',
+        name: 'Unhas & Podologia',
+        image: '/cat-manicure.png',
+        href: '/produtos?categoria=Unhas%20%26%20Podologia'
     },
     {
         id: 'cabeleireiro',
@@ -34,10 +28,16 @@ const homeCategories = [
         href: '/produtos?categoria=Cabeleireiro'
     },
     {
-        id: 'reposicao-rapida',
-        name: 'Reposição rápida',
+        id: 'estetica',
+        name: 'Estética',
+        image: '/cat-estetica.png',
+        href: '/produtos?categoria=Est%C3%A9tica'
+    },
+    {
+        id: 'lash-sobrancelhas',
+        name: 'Lash & Sobrancelhas',
         image: '/cat-acessorios.png',
-        href: '/reposicao-rapida'
+        href: '/produtos?categoria=Lash%20%26%20Sobrancelhas'
     }
 ];
 
@@ -47,10 +47,11 @@ export default function Categories() {
             <div className="container mx-auto px-6">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-black font-heading text-[#111111] mb-4 tracking-tighter uppercase">
-                        Abastecimento <span className="text-primary italic">por categoria</span>
+                        ENCONTRE OS ESSENCIAIS <br />
+                        <span className="text-primary italic">DA SUA ROTINA PROFISSIONAL</span>
                     </h2>
                     <p className="text-[#111111]/60 font-medium max-w-2xl mx-auto">
-                        Tudo o que sua operação precisa organizado para facilitar seu pedido de reposição.
+                        Tudo organizado por categoria para você repor estoque com rapidez, praticidade e menos tempo perdido na busca.
                     </p>
                 </div>
 

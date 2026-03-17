@@ -4,23 +4,23 @@ export default function TrustSection() {
     const trustPoints = [
         {
             icon: <ShieldCheck className="w-8 h-8 text-primary" />,
-            title: "Compra segura",
-            description: "Plataforma protegida e ambiente seguro para suas transações."
+            title: "COMPRA SEGURA",
+            description: "Ambiente protegido para você comprar com mais tranquilidade do início ao fim."
         },
         {
             icon: <CreditCard className="w-8 h-8 text-primary" />,
-            title: "Pagamento flexível",
-            description: "Aceitamos Pix e cartões com parcelamento facilitado."
+            title: "PAGAMENTO FLEXÍVEL",
+            description: "Pague via Pix ou cartão e escolha a forma mais prática para sua reposição."
         },
         {
             icon: <MessageCircle className="w-8 h-8 text-primary" />,
-            title: "Suporte Profissional",
-            description: "Atendimento técnico humanizado via WhatsApp."
+            title: "SUPORTE PROFISSIONAL",
+            description: "Atendimento humanizado para ajudar você a comprar certo, sem perder tempo."
         },
         {
             icon: <HelpCircle className="w-8 h-8 text-primary" />,
-            title: "Dúvidas técnicas?",
-            description: "Estamos prontos para orientar sobre o uso de cada item."
+            title: "DÚVIDAS TÉCNICAS?",
+            description: "Nossa equipe está pronta para orientar sobre itens, uso e compra ideal para sua rotina."
         }
     ];
 

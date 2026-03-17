@@ -17,32 +17,29 @@ export default function InstitutionalBanner() {
 
             <div className="container mx-auto px-6 relative z-10 py-20">
                 <div className="max-w-4xl mx-auto text-center">
-                    <span className="text-[#C60B12] uppercase tracking-[0.3em] font-bold text-sm mb-6 block">
-                        NV PRO
+                    <span className="text-primary uppercase tracking-[0.3em] font-black text-xs mb-12 block">
+                        COMPROMISSO COM A SUA ROTINA
                     </span>
 
-                    <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-8 text-white leading-tight">
-                        Na rotina de quem <br className="hidden md:block" />
-                        <span className="italic font-light">vive da beleza</span>
-                    </h2>
-
-                    <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-12 font-light leading-relaxed">
-                        Profissionais que trabalham todos os dias com cuidado, técnica e dedicação contam com os essenciais da NV PRO.
-                    </p>
-
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
-                        <Link
-                            href="/produtos"
-                            className="w-full sm:w-auto bg-[#F5F1ED] text-[#111111] font-bold py-4 px-10 tracking-widest hover:bg-white transition-all uppercase text-xs"
-                        >
-                            Ver produtos essenciais
-                        </Link>
-                        <Link
-                            href="/produtos"
-                            className="w-full sm:w-auto bg-[#C60B12] text-white font-bold py-4 px-10 tracking-widest hover:bg-[#C60B12]/90 transition-all uppercase text-xs"
-                        >
-                            Comprar agora
-                        </Link>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-left border-t border-white/10 pt-12">
+                        <div className="flex flex-col gap-4">
+                            <div className="w-12 h-1 bg-primary"></div>
+                            <p className="text-xl md:text-2xl font-heading font-bold text-white leading-tight uppercase tracking-tighter">
+                                Feito para quem precisa repor rápido sem parar o atendimento.
+                            </p>
+                        </div>
+                        <div className="flex flex-col gap-4">
+                            <div className="w-12 h-1 bg-primary"></div>
+                            <p className="text-xl md:text-2xl font-heading font-bold text-white leading-tight uppercase tracking-tighter">
+                                Pensado para profissionais que vivem da beleza todos os dias.
+                            </p>
+                        </div>
+                        <div className="flex flex-col gap-4">
+                            <div className="w-12 h-1 bg-primary"></div>
+                            <p className="text-xl md:text-2xl font-heading font-bold text-white leading-tight uppercase tracking-tighter">
+                                Agilidade e praticidade para a rotina de quem atende com excelência.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>

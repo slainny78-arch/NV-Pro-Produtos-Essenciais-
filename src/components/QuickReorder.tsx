@@ -6,12 +6,12 @@ import { useCart } from '@/context/CartContext';
 import { useState, useEffect } from 'react';
 
 const products = [
-    { id: 205, name: 'Luvas Nitrílicas Profissionais', price: 49.90, priceStr: 'R$ 49,90', placeholder: 'LN', image: '/produtos/marco-boni-luva-latex-preta-p.jpg', category: 'Biossegurança', isHighlight: true },
-    { id: 206, name: 'Máscara Descartável Tripla', price: 19.90, priceStr: 'R$ 19,90', placeholder: 'MD', image: '/produtos/mascara-descartavel-com-elastico-tripla-camada.jpg.jpg', category: 'Biossegurança', isHighlight: true },
-    { id: 219, name: 'Algodão Profissional 500g', price: 25.50, priceStr: 'R$ 25,50', placeholder: 'AQ', image: '/produtos/algodao-sussex-quadrado-95g.jpg.jpg', category: 'Estética', isHighlight: false },
-    { id: 221, name: 'Microbrush 100 un.', price: 14.90, priceStr: 'R$ 14,90', placeholder: 'MB', image: '/produtos/aplicador-gloss-descartavel-rosa-para-extensao-de-cilios-100un.jpg.jpg', category: 'Lash', isHighlight: false },
-    { id: 201, name: 'Touca Descartável 100 un.', price: 12.90, priceStr: 'R$ 12,90', placeholder: 'TD', image: '/produtos/touca-plastica-descartatavel.jpg.jpg', category: 'Descartáveis', isHighlight: false },
-    { id: 204, name: 'Bandeja Descartável', price: 39.90, priceStr: 'R$ 39,90', placeholder: 'BD', image: '/produtos/caixa-coletora-pequena.jpg.jpg', category: 'Descartáveis', isHighlight: true },
+    { id: 205, name: 'Luvas Nitrílicas Profissionais', price: 49.90, priceStr: 'R$ 49,90', placeholder: 'LN', image: '/produtos/marco-boni-luva-latex-preta-p-biosseguranca.jpg', category: 'Biossegurança', isHighlight: true },
+    { id: 206, name: 'Máscara Descartável Tripla', price: 19.90, priceStr: 'R$ 19,90', placeholder: 'MD', image: '/produtos/mascara-descartavel-com-elastico-tripla-camada-biosseguranca.jpg', category: 'Biossegurança', isHighlight: true },
+    { id: 219, name: 'Algodão Profissional 500g', price: 25.50, priceStr: 'R$ 25,50', placeholder: 'AQ', image: '/produtos/sussex-alogdao-quadradinhos-95g-descartavel.jpg', category: 'Estética', isHighlight: false },
+    { id: 221, name: 'Microbrush 100 un.', price: 14.90, priceStr: 'R$ 14,90', placeholder: 'MB', image: '/produtos/aplicador-gloss-cilios-100un.jpg', category: 'Lash', isHighlight: false },
+    { id: 201, name: 'Touca Descartável 100 un.', price: 12.90, priceStr: 'R$ 12,90', placeholder: 'TD', image: '/produtos/touca-plastica-descartatavel.jpg', category: 'Descartáveis', isHighlight: false },
+    { id: 204, name: 'Bandeja Descartável', price: 39.90, priceStr: 'R$ 39,90', placeholder: 'BD', image: '/produtos/caixa-coletora-pequena.jpg', category: 'Descartáveis', isHighlight: true },
 ];
 
 export default function QuickReorder() {
@@ -84,10 +84,10 @@ export default function QuickReorder() {
                 <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-16 gap-6 text-center md:text-left">
                     <div>
                         <h2 className="text-4xl md:text-5xl font-black font-heading text-[#111111] mb-4 tracking-tighter uppercase">
-                            Reposição <span className="text-primary italic">rápida</span>
+                            REPOSIÇÃO <span className="text-primary italic">RÁPIDA</span>
                         </h2>
                         <p className="text-[#111111]/60 font-medium max-w-xl">
-                            Selecione os essenciais do seu dia a dia e abasteça seu estoque em poucos cliques.
+                            Selecione os itens mais usados no seu dia a dia e abasteça seu estoque em poucos cliques.
                         </p>
                     </div>
 
@@ -111,7 +111,7 @@ export default function QuickReorder() {
                 <div className="bg-[#111111] text-white p-4 flex flex-col sm:flex-row justify-between items-center mb-10 gap-4 rounded-sm">
                     <p className="text-xs font-bold uppercase tracking-widest flex items-center gap-3">
                         <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                        Entrega local expressa em Joinville
+                        ENTREGA LOCAL EXPRESSA EM JOINVILLE
                     </p>
                     <Link
                         href="/carrinho"

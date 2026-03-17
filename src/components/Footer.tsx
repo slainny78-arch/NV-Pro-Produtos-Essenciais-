@@ -13,10 +13,10 @@ export default function Footer() {
                             <span className="text-primary">NV</span> <span>PRO</span>
                         </Link>
                         <p className="text-[#F5F1ED]/60 text-sm leading-relaxed mb-8 font-medium">
-                            Distribuição especializada de itens essenciais e biossegurança para profissionais da beleza. Abastecimento ágil para quem não pode parar.
+                            Distribuição especializada de itens essenciais, descartáveis e biossegurança para profissionais da beleza. Reposição ágil para quem não pode parar.
                         </p>
                         <div className="text-[10px] font-black uppercase tracking-widest text-[#F5F1ED]/40">
-                            CNPJ: 00.000.000/0000-00 (Realizar ajuste)
+                            CNPJ: 22.137.410/0001-11
                         </div>
                     </div>
 
@@ -24,10 +24,10 @@ export default function Footer() {
                     <div>
                         <h3 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-8">Navegação</h3>
                         <ul className="space-y-4 text-xs font-bold uppercase tracking-widest">
-                            <li><Link href="/produtos" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Catálogo de Produtos</Link></li>
-                            <li><Link href="/reposicao-rapida" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Reposição Expressa</Link></li>
+                            <li><Link href="/produtos" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Catálogo de produtos</Link></li>
+                            <li><Link href="/reposicao-rapida" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Reposição rápida</Link></li>
                             <li><Link href="/sobre" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Sobre a NV PRO</Link></li>
-                            <li><Link href="/contato" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Fale Conosco</Link></li>
+                            <li><a href="https://api.whatsapp.com/send?phone=5547997660480" target="_blank" rel="noopener noreferrer" className="text-[#F5F1ED]/60 hover:text-primary transition-colors">Fale conosco</a></li>
                         </ul>
                     </div>
 
@@ -35,26 +35,26 @@ export default function Footer() {
                     <div>
                         <h3 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-8">Atendimento</h3>
                         <ul className="space-y-4 text-xs font-bold uppercase tracking-widest">
-                            <li className="text-[#F5F1ED]/60">Suporte Profissional</li>
+                            <li className="text-[#F5F1ED]/60">Suporte profissional</li>
                             <li>
                                 <a href="https://api.whatsapp.com/send?phone=5547997660480" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition-colors text-lg font-black">
                                     (47) 99766-0480
                                 </a>
                             </li>
-                            <li className="text-[#F5F1ED]/60">Segunda a Sexta — 09h às 18h</li>
+                            <li className="text-[#F5F1ED]/60">Segunda a sexta — 09h às 18h</li>
                         </ul>
                     </div>
 
                     {/* Region */}
                     <div>
-                        <h3 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-8">Sede & Logística</h3>
+                        <h3 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-8">Sede & logística</h3>
                         <ul className="space-y-4 text-xs font-bold uppercase tracking-widest">
                             <li className="text-white flex items-center gap-3">
                                 <span className="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.6)]"></span> Joinville (SC)
                             </li>
                             <li className="text-[#F5F1ED]/60 leading-relaxed">
-                                Centro de Distribuição NV PRO <br />
-                                Base Operacional Norte
+                                Centro de distribuição NV PRO <br />
+                                Base operacional norte
                             </li>
                             <li className="text-primary font-black pt-2 border-t border-[#333333] inline-block">Envios para todo o Brasil</li>
                         </ul>

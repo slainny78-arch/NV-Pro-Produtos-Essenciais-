@@ -21,12 +21,10 @@ export default function Header() {
                 </div>
 
                 <nav className="hidden lg:flex items-center gap-8">
-                    <Link href="/" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Início</Link>
-                    <Link href="/reposicao-rapida" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Reposição rápida</Link>
-                    <Link href="/#categorias" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Categorias</Link>
-                    <Link href="/produtos" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Produtos</Link>
-                    <Link href="/sobre" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Sobre</Link>
-                    <Link href="/contato" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Contato</Link>
+                    <Link href="/reposicao-rapida" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Reposição Rápida</Link>
+                    <Link href="/produtos" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Catálogo Completo</Link>
+                    <Link href="/#categorias" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">Departamentos</Link>
+                    <Link href="/sobre" className="text-sm font-medium text-[#F5F1ED] hover:text-primary transition-colors">A NV PRO</Link>
                 </nav>
 
                 {/* Right side interactions */}
@@ -45,9 +43,9 @@ export default function Header() {
                     </Link>
 
                     {/* Call to Action */}
-                    <Link href="/contato" className="hidden sm:block bg-primary hover:bg-primary/90 text-[#111111] px-6 py-2.5 rounded-sm font-bold transition-all duration-300">
+                    <a href="https://api.whatsapp.com/send?phone=5547997660480" target="_blank" rel="noopener noreferrer" className="hidden sm:block bg-primary hover:bg-primary/90 text-[#111111] px-6 py-2.5 rounded-sm font-bold transition-all duration-300">
                         Fale conosco
-                    </Link>
+                    </a>
                 </div>
             </div>
         </header>
